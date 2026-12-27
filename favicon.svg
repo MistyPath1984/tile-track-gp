@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- ロゴの「T」のタイル（緑のタイルに道の T と小さな車）。2026-12-05 リリース前レビュー 03-5 -->
+  <rect x="3" y="6" width="58" height="56" rx="10" fill="#6f9e70"/>
+  <rect x="3" y="3" width="58" height="54" rx="10" fill="#86b886"/>
+  <path d="M15 17 H49 M32 17 V48" stroke="#f4efe6" stroke-width="13" stroke-linecap="round" fill="none"/>
+  <path d="M15 17 H49 M32 17 V48" stroke="#323a4b" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <rect x="29" y="30" width="6" height="9" rx="1.5" fill="#f0a24a"/>
+</svg>
